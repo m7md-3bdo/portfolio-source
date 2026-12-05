@@ -1,0 +1,171 @@
+/*
+ * UI copy in English and Arabic.
+ * Text wrapped in *asterisks* is rendered as an <em> accent by <Rich />.
+ * Arrays are rendered one item per animated line.
+ */
+export const translations = {
+  en: {
+    metaTitle: 'Mohamed Abdelwahab — Frontend Developer',
+    skip: 'Skip to content',
+    brandLabel: 'Mohamed Abdelwahab — back to top',
+    navLabel: 'Primary',
+    navHome: 'Home',
+    navAbout: 'About',
+    navSkills: 'Skills',
+    navProjects: 'Projects',
+    navJourney: 'Journey',
+    navContact: 'Contact',
+    navCta: "Let's talk",
+    langLabel: 'تغيير اللغة إلى العربية',
+    menuOpen: 'Open menu',
+    menuClose: 'Close menu',
+
+    heroEyebrow: "Hi, I'm Mohamed Abdelwahab",
+    heroTitle: ['Building digital', 'experiences that', 'feel *different.*'],
+    heroTagline: 'Frontend Developer · Tanta, Egypt',
+    heroCta1: 'Explore my work',
+    heroCta2: "Let's connect",
+    heroCaption: 'Tanta, Egypt',
+    shatterHint: 'Hover the glass',
+    portraitAlt: 'Portrait of Mohamed Abdelwahab',
+    scroll: 'Scroll to explore',
+    localTime: 'Local time',
+
+    aboutLabel: 'About me',
+    aboutStatement: 'I enjoy turning ideas into websites that look good — and feel *comfortable* to use.',
+    aboutImgAlt: 'Mohamed Abdelwahab sitting by a window',
+    aboutFig: 'Fig. 02 — Off screen, still thinking about spacing.',
+    aboutP1:
+      "I'm Mohamed Abdelwahab, a frontend developer from Tanta, Egypt, studying at the Faculty of Computers and Informatics (Computer Science department), Tanta University. What pulls me in is the visual side of the web: design, layout, and how a page guides you without you noticing.",
+    aboutP2:
+      "Through hands-on projects and my DEPI Front-End training, I'm learning how to bring designs to life with code — from clean, structured HTML and CSS to interactive apps. Every project is a chance to learn something new and do it a little better than the last one.",
+    facts: [
+      ['Based in', 'Tanta, Egypt'],
+      ['Studying', 'Computers & Informatics — CS dept.'],
+      ['Training', 'DEPI Front-End'],
+      ['Focus', 'Layout, responsive UI & UX'],
+    ],
+    principles: [
+      ['Layout first', 'Structure, hierarchy and whitespace come before decoration. A clear layout does most of the work.'],
+      ['Every screen size', 'Layouts that adapt properly — from a wide desktop to a phone in one hand — not just shrink.'],
+      ['Comfort in the details', 'Readable type, honest feedback and small interactions that make a site feel easy to use.'],
+    ],
+
+    skillsLabel: 'Skills & technologies',
+    skillsLead: 'The tools I use to build — grouped by what they do, *not by percentages.*',
+    learning: 'learning',
+
+    projectsLabel: 'Selected projects',
+    projectsLead: 'Real interfaces, real screenshots. *Three featured builds* and a few earlier experiments.',
+    typePersonal: 'Personal project',
+    typeClient: 'Client project',
+    liveDemo: 'Live demo',
+    viewCode: 'View code',
+    openLive: 'Open the live website of',
+    techLabel: 'Technologies',
+    hoverHint: 'Hover to peek at another screen',
+    moreTitle: 'More work',
+    moreDesc: 'Earlier builds where I sharpened the basics — layout, interaction and plain JavaScript.',
+
+    journeyLabel: 'Education & journey',
+    journeyBig: 'From first *<div>* to real products.',
+    journeyNote: "A short, honest timeline of how I got here — and where I'm still learning.",
+
+    contactLabel: 'Contact',
+    contactTitle: ['Have an idea?', "Let's make it *feel different.*"],
+    contactText:
+      "I'm always happy to talk about websites, collaborations, or a chance to learn something new. WhatsApp is the quickest way to reach me.",
+    waK: 'WhatsApp — fastest reply',
+    waBtn: 'Chat on WhatsApp',
+    waMessage: "Hi Mohamed, I saw your portfolio and I'd like to talk about a project.",
+    emailK: 'Or by email',
+    copyEmail: 'Copy email',
+    copied: 'Email copied to clipboard',
+    copyFailed: 'Could not copy — the address is selected for you',
+
+    footerMade: 'Developed by Mohamed Abdelwahab',
+    backTop: 'Back to top',
+  },
+
+  ar: {
+    metaTitle: 'محمد عبد الوهاب — مطوّر واجهات أمامية',
+    skip: 'انتقل إلى المحتوى',
+    brandLabel: 'محمد عبد الوهاب — العودة للأعلى',
+    navLabel: 'القائمة الرئيسية',
+    navHome: 'الرئيسية',
+    navAbout: 'عنّي',
+    navSkills: 'المهارات',
+    navProjects: 'المشاريع',
+    navJourney: 'رحلتي',
+    navContact: 'تواصل',
+    navCta: 'لنتحدث',
+    langLabel: 'Switch language to English',
+    menuOpen: 'فتح القائمة',
+    menuClose: 'إغلاق القائمة',
+
+    heroEyebrow: 'أهلًا، أنا محمد عبد الوهاب',
+    heroTitle: ['أصمّم وأبني', 'تجارب رقمية', 'بإحساس *مختلف.*'],
+    heroTagline: 'مطوّر واجهات أمامية · طنطا، مصر',
+    heroCta1: 'استكشف أعمالي',
+    heroCta2: 'لنتواصل',
+    heroCaption: 'طنطا، مصر',
+    shatterHint: 'مرّر المؤشر على الزجاج',
+    portraitAlt: 'صورة شخصية لمحمد عبد الوهاب',
+    scroll: 'مرّر للاستكشاف',
+    localTime: 'التوقيت المحلي',
+
+    aboutLabel: 'عنّي',
+    aboutStatement: 'أستمتع بتحويل الأفكار إلى مواقع تبدو جميلة، وتكون *مريحة* في الاستخدام.',
+    aboutImgAlt: 'محمد عبد الوهاب جالسًا بجوار نافذة',
+    aboutFig: 'لقطة ٠٢ — بعيدًا عن الشاشة، وما زلت أفكّر في المسافات.',
+    aboutP1:
+      'أنا محمد عبد الوهاب، مطوّر واجهات أمامية من طنطا، وطالب بكلية الحاسبات والمعلومات — قسم علوم الحاسب — بجامعة طنطا. يجذبني الجانب البصري من الويب: التصميم، وتوزيع العناصر، وكيف ترشدك الصفحة دون أن تشعر.',
+    aboutP2:
+      'من خلال مشاريع عملية وتدريب DEPI للواجهات الأمامية، أتعلّم كيف أحوّل التصاميم إلى كود حقيقي — من HTML وCSS منظّمين إلى تطبيقات تفاعلية. كل مشروع فرصة لأتعلّم شيئًا جديدًا وأقدّمه بشكل أفضل من سابقه.',
+    facts: [
+      ['المدينة', 'طنطا، مصر'],
+      ['الدراسة', 'حاسبات ومعلومات — قسم علوم الحاسب'],
+      ['التدريب', 'DEPI — واجهات أمامية'],
+      ['التركيز', 'التخطيط والتصميم المتجاوب وتجربة المستخدم'],
+    ],
+    principles: [
+      ['التخطيط أولًا', 'البنية والتسلسل البصري والمساحات البيضاء قبل أي زخرفة. التخطيط الواضح يقوم بمعظم العمل.'],
+      ['لكل حجم شاشة', 'تصميمات تتكيّف فعلًا — من شاشة مكتب عريضة إلى هاتف في يد واحدة — لا مجرد تصغير.'],
+      ['الراحة في التفاصيل', 'خطوط سهلة القراءة، واستجابة واضحة، وتفاعلات صغيرة تجعل الموقع سهل الاستخدام.'],
+    ],
+
+    skillsLabel: 'المهارات والتقنيات',
+    skillsLead: 'الأدوات التي أبني بها — مقسّمة حسب دورها، *لا حسب النسب المئوية.*',
+    learning: 'أتعلّمها',
+
+    projectsLabel: 'مشاريع مختارة',
+    projectsLead: 'واجهات حقيقية ولقطات شاشة حقيقية. *ثلاثة مشاريع مميّزة* وبعض التجارب السابقة.',
+    typePersonal: 'مشروع شخصي',
+    typeClient: 'مشروع لعميل',
+    liveDemo: 'الموقع المباشر',
+    viewCode: 'الكود',
+    openLive: 'افتح الموقع المباشر لمشروع',
+    techLabel: 'التقنيات',
+    hoverHint: 'مرّر المؤشر لرؤية شاشة أخرى',
+    moreTitle: 'أعمال أخرى',
+    moreDesc: 'مشاريع سابقة صقلت فيها الأساسيات — التخطيط والتفاعل وJavaScript الخالص.',
+
+    journeyLabel: 'التعليم والرحلة',
+    journeyBig: 'من أول *<div>* إلى منتجات حقيقية.',
+    journeyNote: 'خط زمني قصير وصادق لما وصلت إليه — وما زلت أتعلّمه.',
+
+    contactLabel: 'تواصل',
+    contactTitle: ['لديك فكرة؟', 'لنجعلها *مختلفة.*'],
+    contactText: 'يسعدني دائمًا الحديث عن المواقع أو التعاون أو أي فرصة لتعلّم شيء جديد. واتساب هو أسرع طريقة للتواصل معي.',
+    waK: 'واتساب — أسرع رد',
+    waBtn: 'كلّمني على واتساب',
+    waMessage: 'أهلًا محمد، شفت البورتفوليو بتاعك وعاوز أتكلم معاك في مشروع.',
+    emailK: 'أو عبر البريد',
+    copyEmail: 'نسخ البريد',
+    copied: 'تم نسخ البريد الإلكتروني',
+    copyFailed: 'تعذّر النسخ — تم تحديد العنوان لك',
+
+    footerMade: 'Developed by Mohamed Abdelwahab',
+    backTop: 'العودة للأعلى',
+  },
+};
